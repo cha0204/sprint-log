@@ -4,3 +4,6 @@
 
 # macOS 가 만드는 파일
 .DS_Store
+.env
+*.log
+todo-local-backup.md
